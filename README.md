@@ -52,11 +52,11 @@ Fecha de publicación en GitHub: 11/12/2026.
 
 | Comprobación | Estado |
 |---|---|
-| Código fuente y .gitignore | Publicación en curso |
-| `npm run test` | Pendiente: falta `@rollup/rollup-linux-x64-gnu` en el entorno |
+| Código fuente y .gitignore | Publicados en GitHub |
+| `npm run test` | Pendiente: falta `@rollup/rollup-linux-x64-gnu` en el entorno de preparación |
 | `npm run lint` | No aplica: no existe script |
 | `npm run build` | Pendiente: bloqueado por dependencia nativa de Rollup |
 | `npm run preview` | Pendiente de build |
-| Vercel y siete comprobaciones públicas | Pendiente |
+| Vercel y siete comprobaciones públicas | Pendiente de URL y pruebas en producción |
 
-Pruebas públicas requeridas: carga, API, navegación a detalle, recarga directa de detalle, favoritos tras recargar, validación y envío del formulario, y diseño responsive.
+Repositorio: https://github.com/Nicolas-015/pulso-abierto\n\nPruebas públicas requeridas: carga, API, navegación a detalle, recarga directa de detalle, favoritos tras recargar, validación y envío del formulario, y diseño responsive.
