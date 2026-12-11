@@ -7,7 +7,7 @@ async function readJson<T>(url: string, signal?: AbortSignal): Promise<T> {
   return response.json() as Promise<T>;
 }
 export async function searchCoins(query: string, currency: Currency, signal?: AbortSignal): Promise<Coin[]> {
-  const found = await readJson<SearchResponse>(`${API}/search?query=${encodeURIComponent(query.trim()}}`, signal);
+  const found = await readJson<SearchResponse>(`${API}/search?query=${encodeURIComponent(query.trim())}`, signal);
   const ids = (found.coins ?? []).slice(0, 10).map((coin) => coin.id);
   if (!ids.length) return [];
   const params = new URLSearchParams({ vs_currency: currency, ids: ids.join(','), order: 'market_cap_desc', per_page: '10', page: '1', sparkline: 'false' });
