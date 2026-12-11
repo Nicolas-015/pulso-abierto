@@ -59,4 +59,4 @@ Fecha de publicación en GitHub: 11/12/2026.
 | `npm run preview` | Pendiente de build |
 | Vercel y siete comprobaciones públicas | Pendiente de URL y pruebas en producción |
 
-Repositorio: https://github.com/Nicolas-015/pulso-abierto\n\nPruebas públicas requeridas: carga, API, navegación a detalle, recarga directa de detalle, favoritos tras recargar, validación y envío del formulario, y diseño responsive.
+
